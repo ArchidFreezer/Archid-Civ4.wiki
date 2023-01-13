@@ -1,0 +1,1 @@
+Discovery of this tech is the time when a civ starts to create more permanent structures and allows for more complex specialist roles.
