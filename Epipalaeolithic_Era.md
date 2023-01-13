@@ -1,0 +1,3 @@
+This the standard starting era and during this period the civ starts to form into a coherent unit but without any real trade specialisation with the pop being split between those that go out to hunt and those that stay closer to home. The techs in this era are also split roughly along those lines.
+
+There are very few building available as the civ does not have permanent settlements at this point in time. Food, culture and research are also in very short supply in this era with food and research coming mostly from hunting.
